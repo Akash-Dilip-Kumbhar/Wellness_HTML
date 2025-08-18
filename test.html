@@ -23,7 +23,7 @@
     <link href="dist/css/style.min.css" rel="stylesheet">
     <!-- Dashboard 1 Page CSS -->
     <link href="dist/css/pages/dashboard1.css" rel="stylesheet">
-
+    <link rel="stylesheet" href="dist/css/pages/tab-page.css">
     <style>
         .body {
             background-color: white !important;
@@ -37,17 +37,19 @@
 
         .form-group {
             position: relative;
-            margin-bottom: 2rem;
+        }
+
+        hr {
+            margin: 0;
         }
 
         .form-control {
             border: 1px solid #ccc;
-            border-radius: 6px;
-            padding: 1rem 0.75rem 0.25rem 0.75rem;
             background: transparent;
             width: 100%;
-            font-size: 16px;
             color: #000;
+            border-radius: 0;
+            min-height: 38px;
         }
 
         .form-control::placeholder {
@@ -58,6 +60,18 @@
             outline: none;
             border-color: #007bff;
             background: transparent;
+        }
+
+        .form-row .form-title {
+            font-weight: 600;
+            color: #000;
+            margin: 10px;
+        }
+        .form-check{
+            margin: 0 10px;
+        }
+        .form-check-input{
+            margin-left: -1rem;
         }
 
         .floating-label {
@@ -80,6 +94,7 @@
             font-size: 12px;
             color: #007bff;
             z-index: 2;
+            background-color: #fff;
         }
 
         .card-title {
@@ -92,6 +107,18 @@
             color: gray !important;
             opacity: 1;
             /* Ensure it's not faded */
+        }
+
+        .input-group-supportx {
+            height: max-content;
+            padding: .375rem .75rem;
+            font-size: .875rem;
+            line-height: 1.5;
+            color: #4F5467;
+            text-align: center;
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            min-height: 38px;
         }
 
         .data-box {
@@ -141,7 +168,8 @@
             margin: 0 5px;
             color: #007bff;
             font-size: 14px;
-        }   
+        }
+
         .action-icons i.fa-trash {
             color: red;
         }
@@ -832,27 +860,7 @@
             <!-- Container fluid  -->
             <!-- ============================================================== -->
             <div class="container-fluid">
-                <!-- ============================================================== -->
-                <!-- Bread crumb and right sidebar toggle -->
-                <!-- ============================================================== -->
-                <div class="row page-titles">
-                    <div class="col-md-5 align-self-center">
-                        <h4 class="text-themecolor">Dashboard 1</h4>
-                    </div>
-                    <div class="col-md-7 align-self-center text-right">
-                        <div class="d-flex justify-content-end align-items-center">
-                            <ol class="breadcrumb">
-                                <li class="breadcrumb-item"><a href="javascript:void(0)">Home</a></li>
-                                <li class="breadcrumb-item active">Dashboard 1</li>
-                            </ol>
-                            <button type="button" class="btn btn-success d-none d-lg-block m-l-15"><i
-                                    class="fa fa-plus-circle"></i> Create New</button>
-                        </div>
-                    </div>
-                </div>
-                <!-- ============================================================== -->
-                <!-- End Bread crumb and right sidebar toggle -->
-                <!-- ============================================================== -->
+
                 <div class="row">
                     <div class="col-12">
                         <div class="card">
@@ -879,10 +887,6 @@
                                             <span class="data-label">Gender:</span>
                                         </div>
                                     </div>
-
-
-
-
                                     <div class="data-row">
                                         <div class="data-field">
                                             <span class="data-label">UHID No:</span> UH123456
@@ -897,60 +901,234 @@
                                         </div>
                                     </div>
                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="card">
+                            <div class="card-body p-b-0">
+                                <!-- Nav tabs -->
+                                <ul class="nav nav-tabs customtab2" role="tablist">
+                                    <li class="nav-item"> <a class="nav-link" data-toggle="tab" href="#EmancipationGame"
+                                            role="tab"><span class="hidden-sm-up"><i class="ti-user"></i></span> <span
+                                                class="hidden-xs-down">EmancipationGame मुक्तिखेला</span></a> </li>
+
+                                    <li class="nav-item"> <a class="nav-link active" data-toggle="tab" href="#PulseExam"
+                                            role="tab"><span class="hidden-sm-up"><i class="ti-home"></i></span> <span
+                                                class="hidden-xs-down">8PulseExam
+                                                अष्टविधनाडीपरीक्षा</span></a> </li>
+
+                                    <li class="nav-item"> <a class="nav-link" data-toggle="tab"
+                                            href="#AyurvedaDiagnosis" role="tab"><span class="hidden-sm-up"><i
+                                                    class="ti-email"></i></span> <span
+                                                class="hidden-xs-down">AyurvedaDiagnosis आयुर्वेदविनिश्चय</span></a>
+                                    </li>
+                                </ul>
+                                <!-- Tab panes -->
+                                <div class="tab-content">
+                                    <div class="tab-pane  p-20" id="EmancipationGame" role="tabpanel">2</div>
+                                    <div class="tab-pane active" id="PulseExam" role="tabpanel">
+                                        <div class="p-1 mt-2">
+                                            <div class="section-heading">
+                                                <h4 class="card-title">PulseExam नाडीपरीक्षा </h4>
+                                            </div>
+
+
+                                            <div class="form-row">
+
+                                                <div class="col-md-2 form-group">
+                                                    <div class="custom-control custom-radio custom-control-inline">
+                                                        <input type="radio" id="prakrut" name="condition"
+                                                            class="custom-control-input" value="normal">
+                                                        <label class="custom-control-label" for="prakrut"> (Normal)
+                                                            प्राकृत
+                                                        </label>
+                                                    </div>
+                                                    <div class="custom-control custom-radio custom-control-inline">
+                                                        <input type="radio" id="vikrut" name="condition"
+                                                            class="custom-control-input" value="abnormal">
+                                                        <label class="custom-control-label" for="vikrut"> (Abnormal)
+                                                            विकृत
+                                                        </label>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-4 form-group row">
+                                                    <input type="text" class="form-control col-8" id="pulseRate"
+                                                        placeholder="">
+                                                    <span class="input-group-supportx col-3"> / Min</span>
+                                                    <label class="floating-label" for="pulseRate">Pulse
+                                                        Rateनाडीगती</label>
+                                                </div>
+
+                                                <div class="col-md-6 form-group row">
+                                                    <div class="col-md-5">
+                                                        <div class="row">
+                                                            <input type="number" class="form-control col-10" id="BPDia"
+                                                                placeholder=" ">
+                                                            <span class="input-group-supportx col-2">/</span>
+                                                            <label class="floating-label" for="BPDia">BPरक्तभार
+                                                                (Dia)</label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-7">
+                                                        <div class="row">
+                                                            <input type="number" class="form-control col-8" id="BPSys"
+                                                                placeholder="">
+                                                            <span class="input-group-supportx col-4"> mm of Hg</span>
+                                                            <label class="floating-label" for="BPSys"> BPरक्तभार
+                                                                (Sys)</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <hr>
+
+                                            <div class="form-row">
+
+                                                <div class="col-md-2 form-group">
+                                                    <div class="form-title">Doshदोष </div>
+                                                </div>
+
+                                                <div class="col-md-8 form-group row align-items-center">
+
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातV
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातकफVK
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातपित्तVP
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातपित्तकफVPK
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातपित्तकफVPK
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                  <div class="offset-md-2 col-md-8 form-group row align-items-center">
+
+
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातV
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातकफVK
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातपित्तVP
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातपित्तकफVPK
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value=""
+                                                            id="flexCheckDefault">
+                                                        <label class="form-check-label" for="flexCheckDefault">
+                                                            वातपित्तकफVPK
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
 
 
 
-                                <div class="form-row mt-2">
-                                    <!-- Prefix -->
-                                    <div class="col-md-1 form-group">
-                                        <select class="form-control" id="prefix" required>
-                                            <option value="">Select Prefix</option>
-                                            <option value="1">Mr.</option>
-                                            <option value="2">Mrs.</option>
-                                            <option value="3">Ms.</option>
-                                            <option value="4">Dr.</option>
-                                        </select>
-                                        <label class="floating-label" for="prefix">Prefix</label>
+                                            <div class="form-row">
+
+                                                <!-- Prefix -->
+                                                <div class="col-md-1 form-group">
+                                                    <select class="form-control" id="prefix" required>
+                                                        <option value="">Select Prefix</option>
+                                                        <option value="1">Mr.</option>
+                                                        <option value="2">Mrs.</option>
+                                                        <option value="3">Ms.</option>
+                                                        <option value="4">Dr.</option>
+                                                    </select>
+                                                    <label class="floating-label" for="prefix">Prefix</label>
+                                                </div>
+
+                                                <div class="col-md-2 form-group">
+                                                    <select class="form-control" id="gender" required>
+                                                        <option value="">Select Gender</option>
+                                                        <option value="1">Male</option>
+                                                        <option value="2">Female</option>
+                                                        <option value="3">Other</option>
+                                                    </select>
+                                                    <label class="floating-label" for="gender">Gender</label>
+                                                </div>
+
+                                                <!-- First Name -->
+                                                <div class="form-group col-md-3">
+                                                    <input type="text" id="FirstName" class="form-control"
+                                                        placeholder=" " maxlength="50">
+                                                    <label class="floating-label" for="FirstName">First Name</label>
+                                                </div>
+
+                                                <!-- Middle Name -->
+                                                <div class="form-group col-md-3">
+                                                    <input type="text" id="MiddleName" class="form-control"
+                                                        placeholder=" " maxlength="50">
+                                                    <label class="floating-label" for="MiddleName">Middle Name</label>
+                                                </div>
+
+                                                <!-- Last Name -->
+                                                <div class="form-group col-md-3">
+                                                    <input type="text" class="form-control" placeholder=" "
+                                                        maxlength="50" id="LastName" name="LastName">
+                                                    <label class="floating-label" for="LastName">Last Name</label>
+                                                </div>
+
+                                            </div>
+                                        </div>
                                     </div>
-
-                                    <!-- Gender -->
-                                    <div class="col-md-2 form-group">
-                                        <select class="form-control" id="gender" required>
-                                            <option value="">Select Gender</option>
-                                            <option value="1">Male</option>
-                                            <option value="2">Female</option>
-                                            <option value="3">Other</option>
-                                        </select>
-                                        <label class="floating-label" for="gender">Gender</label>
-                                    </div>
-
-                                    <!-- First Name -->
-                                    <div class="form-group col-md-3">
-                                        <input type="text" id="FirstName" class="form-control" placeholder=" "
-                                            maxlength="50">
-                                        <label class="floating-label" for="FirstName">First Name</label>
-                                    </div>
-
-                                    <!-- Middle Name -->
-                                    <div class="form-group col-md-3">
-                                        <input type="text" id="MiddleName" class="form-control" placeholder=" "
-                                            maxlength="50">
-                                        <label class="floating-label" for="MiddleName">Middle Name</label>
-                                    </div>
-
-                                    <!-- Last Name -->
-                                    <div class="form-group col-md-3">
-                                        <input type="text" class="form-control" placeholder=" " maxlength="50"
-                                            id="LastName" name="LastName">
-                                        <label class="floating-label" for="LastName">Last Name</label>
-                                    </div>
-
+                                    <div class="tab-pane p-20" id="AyurvedaDiagnosis" role="tabpanel">3</div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                        </div>
+            </div>
             <!-- ============================================================== -->
             <!-- End Container fluid  -->
             <!-- ============================================================== -->
@@ -958,7 +1136,6 @@
         <!-- ============================================================== -->
         <!-- End Page wrapper  -->
         <!-- ============================================================== -->
-
     </div>
     <!-- ============================================================== -->
     <!-- End Wrapper -->
